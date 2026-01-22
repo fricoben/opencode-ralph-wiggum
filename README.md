@@ -132,6 +132,7 @@ Options:
   --no-plugins             Disable non-auth OpenCode plugins for this run (opencode only)
   --no-commit              Don't auto-commit after iterations
   --allow-all              Auto-approve all tool permissions (default: on)
+  --no-allow-all           Require interactive permission prompts (disable auto-approve)
   --help                   Show help
 ```
 
